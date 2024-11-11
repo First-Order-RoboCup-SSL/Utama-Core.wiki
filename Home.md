@@ -1,12 +1,12 @@
 # Welcome to the Team Controller Wiki!
 
-# Requirements:
-## Installed Dependencies:
+# Requirements
+## Required Dependencies
  - Python==3.10.12
  - protobuf==3.20.3
  - numpy (newest version)
-## Usage:
-For this repository to be fully implemented, you will need to run GrSim, SSL_Game_Controller, and an AutoReferee simultaneously in different terminals.
+## Usage
+For this repository to be fully implemented, you need run GrSim, SSL_Game_Controller, and an AutoReferee simultaneously in different terminals.
 > Note: GrSim Defaults to broadcasting vision data from the wrong port (we want 10006) and defaults to DivA.
 # Data flow
 This is the data flow diagram of what will be received and sent by the Team Controller:
