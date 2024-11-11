@@ -5,6 +5,10 @@
  - protobuf==3.20.3
  - numpy (newest version)
 
+# Data flow
+This is the data flow diagram of what will be received and sent by the Team Controller:
+
+
 # Codebase
 This will provide an overview of the current repository and what each file will do.
 > Note: The [PID folder](https://github.com/ICRS-RoboCup-SSL/Team_Controller/tree/main/src/pid) along with the [math_utils.py](https://github.com/ICRS-RoboCup-SSL/Team_Controller/blob/main/src/utils/math_utils.py) file will be moved elsewhere.
