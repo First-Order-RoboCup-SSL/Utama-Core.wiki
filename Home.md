@@ -22,6 +22,7 @@ This folder contains all the different controller classes for communication with
 * Simulation Control (sim)
 * Robot Control (real & real)
 * Game Control (sim & real)
+> Note: Game Control seems to be use for very limited cases so it won't be implemented until later
 ## Data
 This folder contains all the files which perform the initial processing of data being received, this includes:
 * Vision Data
