@@ -1,12 +1,12 @@
 # Welcome to the Team Controller Wiki!
-
+This page contains an overview of how this repository interacts with other components of Robocup SSL and a brief explanation of what is contained in each folder in src.
 # Requirements
 ## Required Dependencies
  - Python==3.10.12
  - protobuf==3.20.3
  - numpy (newest version)
 ## Usage
-For this repository to be fully implemented, you need run GrSim, SSL_Game_Controller, and an AutoReferee simultaneously in different terminals.
+For this repository to be fully implemented, you should run GrSim, SSL_Game_Controller, and an AutoReferee simultaneously in different terminals.
 > Note: GrSim Defaults to broadcasting vision data from the wrong port (we want 10006) and defaults to DivA.
 # Data flow
 This is the data flow diagram of what will be received and sent by the Team Controller:
@@ -25,7 +25,7 @@ This folder contains all the different controller classes for communication with
 * Simulation Control (sim)
 * Robot Control (real & real)
 * Game Control (sim & real)
-> Note: Game Control seems to be use for very limited cases so it won't be implemented until later
+> Note: Game Control seems to be used for very limited cases so it won't be implemented until later
 ## Data
 This folder contains all the files which perform the initial processing of data being received, this includes:
 * Vision Data
