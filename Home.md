@@ -1,0 +1,31 @@
+# Welcome to the Team Controller Wiki!
+
+## Requirements:
+ - Python==3.10.12
+ - protobuf==3.20.3
+ - numpy (newest version)
+
+# Codebase
+This will provide an overview of the current repository and what each file will do.
+> Note: The [PID folder](https://github.com/ICRS-RoboCup-SSL/Team_Controller/tree/main/src/pid) along with the [math_utils.py](https://github.com/ICRS-RoboCup-SSL/Team_Controller/blob/main/src/utils/math_utils.py) file will be moved elsewhere.
+
+> Note: The [robot_startup_controller.py](https://github.com/ICRS-RoboCup-SSL/Team_Controller/blob/main/src/controllers/robot_startup_controller.py) will also be moved elsewhere
+## Config
+This folder contains the [settings.py](https://github.com/ICRS-RoboCup-SSL/Team_Controller/blob/main/src/config/settings.py) file which acts as a config file with all the preset parameters.
+## Controllers
+This folder contains all the different controller classes for communication with both sim & real components, this includes:
+* Simulation Control (sim)
+* Robot Control (real & real)
+* Game Control (sim & real)
+## Data
+This folder contains all the files which perform the initial processing of data being received, this includes:
+* Vision Data
+* Referee Data
+## Utils
+This file contains files which manage network communication via a UDP socket for sending and receiving data:
+* Network Manager
+* Network Utils
+## Tests
+This file contains all the test files for this repository
+## Main
+Ignore it for now as there is no functionality for this Python file.
