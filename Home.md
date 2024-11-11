@@ -16,6 +16,7 @@ This will provide an overview of the current repository and what each file will 
 > Note: The [robot_startup_controller.py](https://github.com/ICRS-RoboCup-SSL/Team_Controller/blob/main/src/controllers/robot_startup_controller.py) will also be moved elsewhere
 ## Config
 This folder contains the [settings.py](https://github.com/ICRS-RoboCup-SSL/Team_Controller/blob/main/src/config/settings.py) file which acts as a config file with all the preset parameters.
+> Note: This is planned to change to a .yaml file using the Hydra framework
 ## Controllers
 This folder contains all the different controller classes for communication with both sim & real components, this includes:
 * Simulation Control (sim)
