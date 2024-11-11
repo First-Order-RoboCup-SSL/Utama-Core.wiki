@@ -7,7 +7,7 @@
 
 # Data flow
 This is the data flow diagram of what will be received and sent by the Team Controller:
-
+![Dataflow Diagram](https://github.com/ICRS-RoboCup-SSL/Team_Controller/blob/main/docs/SSL_dataflow%20diagram.jpg)
 
 # Codebase
 This will provide an overview of the current repository and what each file will do.
