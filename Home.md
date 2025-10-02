@@ -4,7 +4,7 @@ Utama‑Core is the central software stack used by **Team Utama** for RoboCup’
 
 ---
 
-### Field conventions
+## Field conventions
 - All coordinates and velocities will be in meters or meters per second.
 - All angular properties will be in radians or radians per second, normalised between [pi, -pi]. A heading of radian 0 indicates a robot facing towards the positive x-axis (ie left to right).
 - Unless otherwise stated, the coordinate system is aligned such that blue robots are on the left and yellow robots are on the right.
@@ -13,7 +13,7 @@ Utama‑Core is the central software stack used by **Team Utama** for RoboCup’
 
 ---
 
-### Robot IDs
+## Robot IDs
 
 ![robot_ids](https://github.com/First-Order-RoboCup-SSL/Utama-Core/blob/main/assets/images/robot_ids.svg)
 
