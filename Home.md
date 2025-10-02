@@ -13,6 +13,12 @@ Utama‑Core is the central software stack used by **Team Utama** for RoboCup’
 
 ---
 
+### Robot IDs
+
+![robot_ids](https://github.com/First-Order-RoboCup-SSL/Utama-Core/blob/main/assets/images/robot_ids.svg)
+
+---
+
 ## Folder hierarchy
 
 The repository follows a clear folder structure with each directory serving a distinct purpose:
