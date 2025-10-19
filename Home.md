@@ -38,14 +38,6 @@ The repository follows a clear folder structure with each directory serving a di
 
 ---
 
-## Motion planning
-
-Robots must navigate the field while avoiding obstacles and respecting SSL rules (e.g., defence areas).  The `motion_planning` module implements several planners:
-
-(WORK IN PROGRESS)
-
----
-
 ## Team Controller – interfacing with hardware and vision [README](https://github.com/First-Order-RoboCup-SSL/Utama-Core/blob/main/utama_core/team_controller/README.md)
 
 The `team_controller` module handles communication with the simulator or real robots:
