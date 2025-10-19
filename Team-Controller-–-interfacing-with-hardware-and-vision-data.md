@@ -1,6 +1,4 @@
-[README](https://github.com/First-Order-RoboCup-SSL/Utama-Core/blob/main/utama_core/team_controller/README.md)
-
-The `team_controller` module handles communication with the simulator or real robots:
+The `team_controller` module handles communication with the simulator or real robots [README](https://github.com/First-Order-RoboCup-SSL/Utama-Core/blob/main/utama_core/team_controller/README.md):
 
 - To run a full simulation, start `grSim`, the SSL Game Controller and an AutoReferee in separate terminals.  grSim’s default settings must be adjusted to broadcast vision data on port 10006 and the correct division (Div B).  
 - The data flow diagram shows that vision and referee modules send UDP multicast packets to the team controller, which processes them and then sends commands to robots.  
