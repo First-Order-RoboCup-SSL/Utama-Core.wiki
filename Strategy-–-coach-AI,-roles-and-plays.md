@@ -7,7 +7,7 @@ The `strategy` module implements high‑level decision making.  The [README](htt
 | **Duration**| Dynamic, can change instantly | Situational, lasts for a phase | Short-term, finite sequence        |
 | **Example**| `Attacker`, `Goalie`    | `ATTACKING`, `DEFENDING`    | "Dynamic Pass", "Give-and-Go"      |
 
-### Py‑tree representation
+### Py‑tree Components
 
 The strategy is implemented as a **behaviour tree** (py‑tree):
 
