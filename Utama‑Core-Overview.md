@@ -1,5 +1,3 @@
-# Utama‑Core Overview
-
 Utama‑Core is the central software stack used by **Team Utama** for RoboCup’s Small Size League (SSL).  It provides high‑level strategies, low‑level skills, motion‑planning algorithms, simulator interfaces and a team controller for both simulation and real robots.  The codebase is designed around modular folders with clear responsibilities and uses the [`pixi`](https://pixi.sh/latest/) environment manager.  The sections below summarise each module, describe how they interact and reference the relevant source files.
 
 ---
