@@ -8,5 +8,3 @@ Within the codebase:
 - **Controllers** manage communication with the simulation, real robots and the game controller. 
 - **Data** modules process incoming packets.  Referee data classes parse referee messages and expose methods such as `get_latest_referee_data()` and `get_stage()`.  Vision data receivers read UDP packets and update namedtuples for ball and robot positions.  
 - **Utils** handle network communication via UDP sockets.  
-
----
